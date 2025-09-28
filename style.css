@@ -1,0 +1,623 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Press+Start+2P&display=swap');
+/* the head sidebar */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    position: sticky;
+    background-color:#050b1e;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+
+.name h4 {
+    display: flex;
+    color: white;
+    align-items: center;
+    gap:10px;
+    font-size:18px;
+     font-family: "Press Start 2P", system-ui;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+}
+ul {
+    display: flex;
+    list-style: none;
+    gap:60px;
+    font-size:14px;
+    color:beige;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.signup {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.Learn {
+    padding:6px;
+    width:110px;
+    background-color:orange;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 100;
+    image-rendering: pixelated;
+    border-radius: 4px;
+    box-shadow: 0px 4px 4px 4px orangered; 
+    cursor: pointer;
+}
+
+li {
+    display: flex;
+    align-items:start;
+    gap:4px;
+    justify-content: center;
+}
+
+
+.landing {
+    background:url(https://i.redd.it/rp8jkpxyylxc1.gif) no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    min-height:100vh;
+    background-size:cover;
+}
+
+
+h2 {
+    color: white;
+    animation: floatUpDown 3s ease-in-out infinite;
+    font-size:19px;
+    font-family: "Press Start 2P", system-ui;
+}
+
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); 
+  }
+}
+
+.tag img {
+    image-rendering: pixelated;
+    width:350px;
+      animation: floatUpDown 3s ease-in-out infinite;
+}
+
+.tag {
+    
+    display: flex;  
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+}
+.tag p {
+    font-family: sans-serif;
+    font-weight: bold;
+    line-height: 6;
+    font-size:17px;
+    color:white;
+    text-shadow: 4px 10px 5px black;
+}
+
+.COMPANY {
+    display: flex;
+    align-items: center;
+    gap:40px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.started {
+    padding:12px;
+    width:190px;
+    font-size: 13px;
+    background-color: #ffcc00;
+    border: 4px solid #b8860b;
+    box-shadow: 4px 4px 0 #6b4f00;
+    cursor: pointer;
+    font-family: "Press Start 2P", system-ui;
+}
+
+.grass {
+  position: absolute;        
+  top:60dvh;                 
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;      
+}
+
+.grass img {
+  display: block;
+  width: 100%;              
+  object-fit: cover;
+}
+
+
+.started:hover {
+    background-color: #ffd633;
+  box-shadow: 2px 2px 0 #6b4f00;
+}
+
+
+h5 {
+    text-align: center;
+    place-content: center;
+    white-space: nowrap;
+    overflow: hidden;
+    width:0px;
+   animation: typing 5s steps(40, end) forwards; 
+}
+@keyframes typing {
+      from { width: 0; }
+      to { width: 30ch; } 
+}
+
+h5 {
+    text-align: center;
+    font-family: "Press Start 2P", system-ui;
+    font-size:2em;
+    width:0;
+}
+
+.about {
+    position: relative;
+    background-color: #06011A;
+    z-index:-1;
+    display: flex;
+    flex-direction: column;
+    gap:200px;
+    margin-top:10px;
+}
+
+.Journey {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    color: white;
+    animation:autoShow both;
+    animation-timeline: view();
+}
+
+@keyframes autoShow{
+    from{
+        opacity:0;
+        transform: translateY(200px) scale(0.3);
+    }to {
+        opacity:1;
+        transform: translateY(0) scale(1);
+    }
+}
+    
+.Journey p {
+    font-family: sans-serif;
+    color:antiquewhite;
+}    
+
+.Level {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap:90px;
+    animation:autoShow both;
+    animation-timeline: view();
+}
+
+.Level p {
+    color: white;
+    font-size:23px;
+    width:600px;
+    font-family: "Press Start 2P", system-ui ;
+}
+
+.Level span {   
+    color: antiquewhite;
+    font-family: sans-serif;
+}
+
+.right {
+    width:400px;
+}
+
+.left {
+    position: relative;
+}
+ 
+.crowd {
+    width:300px;
+    position: absolute;
+    bottom:0;
+    left:16em;
+}
+
+
+.chops {
+    animation:autoShow both;
+    animation-timeline: view();
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap:90px;
+    position: relative;
+}
+
+.right2 {
+    position: relative;
+    z-index:1;
+}
+
+.front {
+    position: relative;
+    z-index: 1;
+}
+
+.left2 p {
+    color: white;
+    font-size:23px;
+    width:600px;
+    font-family: "Press Start 2P", system-ui ;
+}
+
+.left2 span {
+    color: antiquewhite;
+}
+
+.left2 {
+    color: white;
+    width:500px;
+}
+
+.back {
+    position: absolute;
+    z-index:0;
+    top:0;
+    bottom:0;
+    left:0;
+}
+
+
+
+.rocket {
+    position: relative;
+    left:10px;
+    bottom:0;
+    left:9em;
+}
+
+.right3 {
+    position: relative;
+    width:500px;
+}
+
+.portfolio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap:90px;
+    padding-bottom:100px;
+    animation:autoShow both;
+    animation-timeline: view();
+}
+
+.right3 p {
+    color: white;
+    font-size:23px;
+    width:600px;
+    font-family: "Press Start 2P", system-ui ;
+}
+.bomb {
+    position: relative;
+    border-radius:10px;
+}
+
+.rocket img {
+    position: absolute;
+    right:0;
+    width:200px;
+}
+
+.right3 span {
+    color: antiquewhite;
+    font-family: sans-serif;
+}
+
+.end {
+    background: linear-gradient(to bottom, rgba(6, 2, 1, 0.8), transparent),
+    url(https://www.codedex.io/images/homepage/town%20sq.png) no-repeat center/cover;
+    min-height:100vh;
+    position: relative;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+
+.viewers div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.viewers {
+    display: flex;
+    align-items: center;
+    gap:150px;
+    color: white;
+}
+
+.Learner {
+    font-family: "Press Start 2P", system-ui ;
+    color: orange;
+    font-size:24px;
+}
+
+.viewers div span {
+    font-family:sans-serif;
+    font-size:1em;
+}
+
+.Countrie {
+    font-family: "Press Start 2P", system-ui ;
+    font-size:24px;
+    color: chartreuse;
+}
+
+.exercise {
+    font-family: "Press Start 2P", system-ui ;
+    font-size:24px;
+    color:blueviolet;
+}
+
+.proj {
+    font-family: "Press Start 2P", system-ui ;
+    font-size:24px;
+    color: palevioletred;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    line-height:2.4;
+    position: relative;
+}
+
+.footer p{
+    white-space:nowrap;
+    width:4px;
+  font-family: "Press Start 2P", system-ui ;
+  color: white;
+  text-align: center;
+  font-size:2.3em;
+  width:10%;
+  overflow: hidden;
+  color: white;
+   animation: typing 5s steps(20, end) forwards; 
+   animation-iteration-count: infinite;
+}
+
+.footer button {
+    background-color: skyblue;
+    padding:10px;
+    font-family: "Press Start 2P", system-ui ;
+    color: white;
+    font-size:13px;
+    text-shadow: 4px 3px 5px black;
+    box-shadow:  4px 4px 0 blue;
+}
+
+.troll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+html {
+cursor: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABFklEQVRYR9WXURLDIAhE6/0PbSdOtUpcd1Gnpv1KGpTHBpCE1/cXq+vrMph7dGvXZTtpfW10DCA5jrH1H0Jhs5E0hnZdCR+vb5S8Nn8mQCeS9BdSalYJqMBjAGzq59xAESN7VFVUgV8AZB/dZBR7QTFDCqGquvUBVVoEtgIwpQRzmANSFHgWQKExHdIrPeuMvQNDarXe6nC/AutgV3JW+6bgqQLeV8FekRtgV+ToDKEKnACYKsfZjjkam7a0ZpYTytwmgainpC3HvwBocgKOxqRjehoR9DFKNFYtOwCGYCszobeCbl26N6yyQ6g8X/Wex/rBPsNEV6qAMaJPMynIHQCoSqS9JSMmwef51LflTgCRszU7DvAGiV6mHWfsaVUAAAAASUVORK5CYII=), auto;}
+
+@media screen and (max-width:600px) {
+
+    header {
+        align-items: center;
+        justify-content: center;
+    }
+
+    ul {
+        display: none;
+    }
+
+    .landing {
+        width:100%;
+        height:100%;
+        object-fit: cover;
+        height: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    }
+    .COMPANY {
+        display: grid;
+        grid-template-columns: 1fr 100px;
+        place-content: center;
+        flex-direction:row;
+    }
+
+    .Learn {
+        width:100%;
+        font-size:10px;
+    }
+
+    .tag {
+        width:320px;
+        left:0;
+        gap:50px;
+        
+    }
+
+    .grass {
+        top:570px;
+        overflow: hidden;
+    }
+
+
+    .crowd {
+        left:8em;
+        width:200px;
+    }
+
+    .chops {
+        width:100%;
+        flex-direction: column;
+    }
+
+    .left2 p {
+        width:320px;
+    }
+
+    .right2 {
+        width:320px;
+    }
+
+    .right2 span {
+        font-size: 1.3em;
+    }
+
+    .back {
+        left:10px;
+        width:320px ;
+    }
+
+    .portfolio {
+        width:100%;
+        flex-direction: column-reverse;
+    }
+
+    .right3 {
+        text-align: center;
+        width:320px;
+    }
+
+    .front {
+        width:300px;
+    }
+
+    .left2 {
+        text-align: center;
+        width:320px;
+    }
+
+    .viewers {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap:0;
+    }
+
+    .footer p {
+    font-size:1em;
+    width:100%;
+    }
+
+    .footer button {
+        width:300px;
+    }
+
+
+    .Journey p {
+        width:100%;
+        font-size:1.3em;
+    }
+
+    h5 {
+        font-size:1em;
+        width:100%;
+    }
+    
+    .Level {
+        width:100%;
+        flex-direction: column-reverse;
+    }
+
+    .Level p {
+        font-size:1.3em;
+        width:320px;
+        text-align: center;
+    }
+
+    .right {
+        text-align: center;
+        width:320px;
+    }
+
+    .right3 p {
+        width:320px;
+        font-size:1.3em;
+    }
+
+    .right3 span {
+        font-size:1.3em;
+    }
+
+    .bomb {
+        width:320px;
+    }
+
+    .rocket {
+        bottom:0em;
+        left:7em;
+        width:180px;
+    }
+
+    .Level span {
+        font-size:1.3em;
+        text-align: center;
+
+    }
+
+    .grass img {
+        width:160px;
+    }
+
+    .first {
+        width:10px;
+    }
+
+    .second {
+        display: none;
+    }
+    .third {
+        display: none;
+    }
+
+    .fourh {
+        display: none;
+    }
+
+    .tag img {
+        width:270px;
+    }
+
+    .tag p {
+        line-height:1;
+    }
+}
